@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "189601085090",
+    "project_id": "bonwazadiler-5337b",
+    "storage_bucket": "bonwazadiler-5337b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:189601085090:android:ee262212f15ffb5f9709fb",
+        "android_client_info": {
+          "package_name": "com.bonwazadiler.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAYn_o15d70hHJ16nmoj8t9LlDc2z_MNQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
